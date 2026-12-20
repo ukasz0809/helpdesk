@@ -1,0 +1,61 @@
+﻿ID;Użytkownik;Temat;Opis;Status
+1;admin;przerywa połączenie z siecią;wifi co chwilę przerywa połączenie, mimo, że sieć jest połączona;W trakcie
+2;admin;komputer co chwilę się wyłącza;komputer samoczynnie się restartuje;Zakończone
+3;admin;problem z myszka;myszka się zacina;W trakcie
+4;admin;klawiatura sie zacina;co jakiś czas przy pisaniu litera zostaje i się ciagle wpisuje;Zakończone
+5;admin;monitor gaśnie;co jakiś czas monitor się wyłącza;W trakcie
+6;admin;program do grafiki;proszę o instalacje programu do grafiki;W trakcie
+7;admin;brak konta w WMS;prosze o stworzenie konta w WMS na bazie kowalskiego;Nowe
+8;admin;laptop sie zacina;laptop czasem zawiesza się po kliknięciu i nie reaguje;Zakończone
+9;admin;wifi słabo działa;pliki wolno się ładuja;W trakcie
+10;pzielinski;Brak dostępu do drukarki sieciowej;Nie mogę wydrukować faktury na drukarce w księgowości.;Zakończone
+11;mnowak;Zapomniane hasło do poczty;Proszę o reset hasła do skrzynki e-mail, konto zostało zablokowane.;Zakończone
+12;mnowak;Wolno działający komputer;System uruchamia się ponad 10 minut, programy mocno klatkują.;Nowe
+13;lukasz;Problem z VPN;Podczas pracy zdalnej rozłącza tunel VPN co kilkanaście minut.;Nowe
+14;pzielinski;Brak dźwięku w słuchawkach;Podczas spotkań na Teams nie słychać rozmówców.;Zakończone
+15;lukasz;Instalacja pakietu Office;Proszę o zainstalowanie Excela i Worda na nowym stanowisku.;Nowe
+16;pzielinski;Błąd podczas logowania do ERP;Wyskakuje komunikat: Błąd połączenia z serwerem bazy danych.;Nowe
+17;mnowak;Uszkodzony kabel zasilający;Zasilacz od laptopa przerywa ładowanie przy poruszeniu wtyczką.;Zakończone
+18;pzielinski;Prośba o dostęp do folderu;Potrzebuję uprawnień do odczytu w folderze współdzielonym Marketing.;W trakcie
+19;admin;Nie działa kamera internetowa;Obraz z kamery w laptopie jest całkowicie czarny.;W trakcie
+20;mnowak;Aktualizacja przeglądarki;Wymagana aktualizacja Chrome do najnowszej wersji ze względów bezpieczeństwa.;Nowe
+21;lukasz;Zacięty papier w drukarce;W urządzeniu wielofunkcyjnym na 2 piętrze zaciął się papier w podajniku.;Zakończone
+22;akowalska;Konfiguracja poczty na telefonie;Proszę o pomoc w skonfigurowaniu służbowego maila na iPhonie.;Nowe
+23;pzielinski;Brak internetu po kablu;Po podpięciu kabla sieciowego nie świeci się dioda w gnieździe.;Nowe
+24;mnowak;Niebieski ekran (BSOD);Podczas pracy w Excelu pojawił się niebieski ekran i komputer się zrestartował.;Nowe
+25;akowalska;Wymiana tonera;Drukarka wyświetla komunikat o niskim poziomie czarnego tonera.;Zakończone
+26;mnowak;Nowe konto dla pracownika;Od poniedziałku dołącza nowy handlowiec Jan Nowak, proszę o założenie konta.;Zakończone
+27;admin;Problem z drugim monitorem;System nie wykrywa drugiego monitora podłączonego przez HDMI.;Nowe
+28;lukasz;Zablokowane konto w systemie;Po 3 nieudanych próbach logowania konto zostało zablokowane.;Zakończone
+29;lukasz;Instalacja oprogramowania CAD;Proszę o instalację programu do projektowania na stacji roboczej nr 4.;Zakończone
+30;admin;Dziwne dźwięki z obudowy;Wentylator w komputerze stacjonarnym bardzo głośno buczy.;W trakcie
+31;akowalska;Brak miejsca na dysku C;Zostało mniej niż 1 GB wolnego miejsca, system wyświetla ostrzeżenie.;Zakończone
+32;akowalska;Nie działa klawiatura numeryczna;Przyciski po prawej stronie klawiatury nie reagują na wciskanie.;Nowe
+33;pzielinski;Problem z certyfikatem SSL;Przeglądarka blokuje wejście na wewnętrzny intranet z powodu błędu certyfikatu.;W trakcie
+34;pzielinski;Przeniesienie stanowiska;W piątek zmieniam biurko, proszę o przepięcie sprzętu i telefonu.;W trakcie
+35;lukasz;Błąd w aplikacji WMS;Skaner kodów kreskowych nie przesyła danych do systemu magazynowego.;Zakończone
+36;lukasz;Podejrzany e-mail (Phishing);Otrzymałem dziwną wiadomość z prośbą o podanie hasła, zgłaszam do weryfikacji.;Zakończone
+37;mnowak;Nie otwierają się załączniki PDF;Po kliknięciu w plik PDF program Adobe Reader natychmiast się zamyka.;Zakończone
+38;admin;Problem z mikrofonem;Rozmówcy skarżą się na mocne szumy i trzaski z mojego mikrofonu.;Nowe
+39;admin;Zapotrzebowanie na mysz bezprzewodową;Obecna myszka ma uszkodzony lewy przycisk, proszę o wymianę.;Nowe
+40;lukasz;Brak polskich znaków;Zamiast polskich liter wpisują się dziwne symbole, skrót Ctrl+Shift nie pomaga.;W trakcie
+41;lukasz;Awaria czytnika kart;Czytnik przy wejściu do serwerowni nie reaguje na moją kartę dostępu.;Nowe
+42;admin;Nie działa skanowanie do folderu;Skaner wykonuje skan, ale plik nie pojawia się na dysku sieciowym.;Zakończone
+43;mnowak;Prośba o przedłużenie licencji;Wygasła licencja na program graficzny, proszę o odnowienie.;Zakończone
+44;mnowak;Laptop mocno się nagrzewa;Obudowa od spodu jest bardzo gorąca nawet przy przeglądaniu internetu.;Zakończone
+45;lukasz;Błąd synchronizacji OneDrive;Pliki z pulpitu nie synchronizują się z chmurą, widnieje czerwony krzyżyk.;Nowe
+46;akowalska;Problem z telefonem stacjonarnym;Na wyświetlaczu telefonu VoIP widnieje napis: Brak rejestracji.;Zakończone
+47;pzielinski;Utworzenie grupy mailingowej;Proszę o utworzenie adresu dzial.handlowy@firma.pl dla 5 osób.;Nowe
+48;admin;Zbyt mała rozdzielczość ekranu;Ikony na pulpicie są ogromne i nie mogę zmienić rozdzielczości w ustawieniach.;W trakcie
+49;mnowak;Brak dostępu do bazy SQL;Potrzebuję dostępu tylko do odczytu do bazy produkcyjnej w celu generowania raportów.;W trakcie
+50;admin;Uszkodzony port USB;Pendrive nie jest wykrywany w przednich portach USB komputera.;Zakończone
+51;pzielinski;Program księgowy nie odpowiada;Podczas generowania pliku JPK aplikacja zawiesza się na 50%.;Nowe
+52;admin;Konfiguracja stacji dokującej;Nowa stacja dokująca USB-C nie ładuje laptopa.;W trakcie
+53;admin;Usunięcie starego konta;Pracownik zakończył współpracę, proszę o zablokowanie dostępu do systemów.;Nowe
+54;admin;Problem z logowaniem do Wi-Fi dla gości;Klient w sali konferencyjnej nie może połączyć się z siecią Guest.;Zakończone
+55;lukasz;Błąd makra w Excelu;Po ostatniej aktualizacji przestało działać makro generujące zestawienia.;Zakończone
+56;akowalska;Wymiana baterii w UPS;Zasilacz awaryjny pod biurkiem piszczy i świeci się czerwona dioda.;Nowe
+57;mnowak;Instalacja sterowników drukarki;Nowy laptop nie widzi drukarki sieciowej w dziale kadr.;Zakończone
+58;pzielinski;Przywrócenie usuniętego pliku;Przez pomyłkę usunąłem ważny arkusz z dysku sieciowego, proszę o kopię z backupu.;Nowe
+59;akowalska;Konfiguracja podpisu elektronicznego;Proszę o pomoc w instalacji czytnika i certyfikatu kwalifikowanego.;Zakończone
+60;lukasz;Problem z kamerą w laptopie;Kamera pokazuje niewyraźny obraz;Nowe
