@@ -1,8 +1,59 @@
 import sqlite3
 import csv
+import sys
 
 # --------------------------------
-# Połaczenie z bazą
+# Funkcja do wpisywania hasła z gwiazdkami
+# --------------------------------
+
+def input_password(prompt="Hasło: "):
+    print(prompt, end="", flush=True)
+    password = ""
+    
+    if sys.platform == "win32":
+        import msvcrt
+        while True:
+            ch = msvcrt.getwch()
+            if ch in ("\r", "\n"): 
+                print()
+                break
+            elif ch == "\x08": 
+                if len(password) > 0:
+                    password = password[:-1]
+                    print("\b \b", end="", flush=True)
+            elif ch == "\x03": 
+                raise KeyboardInterrupt
+            else:
+                password += ch
+                print("*", end="", flush=True)
+    else:
+        import tty
+        import termios
+        fd = sys.stdin.fileno()
+        old_settings = termios.tcgetattr(fd)
+        try:
+            tty.setraw(sys.stdin.fileno())
+            while True:
+                ch = sys.stdin.read(1)
+                if ch in ("\r", "\n"):
+                    print("\r")
+                    break
+                elif ch in ("\x7f", "\x08"): 
+                    if len(password) > 0:
+                        password = password[:-1]
+                        print("\b \b", end="", flush=True)
+                elif ch == "\x03":
+                    raise KeyboardInterrupt
+                else:
+                    password += ch
+                    print("*", end="", flush=True)
+        finally:
+            termios.tcsetattr(fd, termios.TCSADRAIN, old_settings)
+            
+    return password
+
+# --------------------------------
+# Połączenie z bazą
 # --------------------------------
 
 conn = sqlite3.connect("helpdesk.db")
@@ -33,13 +84,13 @@ CREATE TABLE IF NOT EXISTS tickets(
 conn.commit()
 
 # --------------------------------
-# Rejestracja uzytkownika
+# Rejestracja użytkownika
 # --------------------------------
 
 def register():
     print("\n[ Rejestracja ]")
     username = input("Podaj login: ")
-    password = input("Podaj hasło: ")
+    password = input_password("Podaj hasło: ")
 
     try:
         cursor.execute("""
@@ -58,9 +109,9 @@ def register():
 # --------------------------------
 
 def login():
-    print("\n=[ Logowanie ]")
+    print("\n[ Logowanie ]")
     username = input("Login: ")
-    password = input("Hasło: ")
+    password = input_password("Hasło: ")
 
     cursor.execute("""
     SELECT *
@@ -224,12 +275,10 @@ def export_tickets():
     tickets = []
 
     if choice == "1":
-        # Pobieramy wszystkie zgłoszenia z bazy
         cursor.execute("SELECT * FROM tickets")
         tickets = cursor.fetchall()
 
     elif choice == "2":
-        # Pytamy użytkownika o frazę filtrującą
         filter_text = input("Podaj frazę do filtrowania (np. status 'Nowe' lub login użytkownika): ")
         
         cursor.execute("""
@@ -247,18 +296,11 @@ def export_tickets():
         print("Brak danych do wyeksportowania dla podanych kryteriów.")
         return
 
-    # Nazwa pliku docelowego
     filename = "raport_zgoszen.csv"
 
-    # Zapis do pliku CSV
-    # Używamy kodowania utf-8-sig, aby polskie znaki poprawnie otwierały się w programie Excel
     with open(filename, mode="w", newline="", encoding="utf-8-sig") as file:
-        writer = csv.writer(file, delimiter=";") # Używamy średnika, preferowanego w polskim Excelu
-        
-        # Zapisujemy nagłówek tabeli
+        writer = csv.writer(file, delimiter=";")
         writer.writerow(["ID", "Użytkownik", "Temat", "Opis", "Status"])
-        
-        # Zapisujemy wszystkie wiersze pobrane z bazy
         writer.writerows(tickets)
 
     print(f"Sukces! Dane zostały wyeksportowane do pliku: {filename}")
@@ -353,5 +395,4 @@ def start():
 
 start()
 
-# Zamknięcie połączenia z bazą
 conn.close()
